@@ -1,0 +1,44 @@
+[
+    {
+        "id": 1,
+        "ad": "Küçük Prens",
+        "yazar": "Antoine de Saint-Exupéry",
+        "kategori": "Hikaye",
+        "toplam_adet": 5,
+        "odunc_alanlar": []
+    },
+    {
+        "id": 2,
+        "ad": "Suç ve Ceza",
+        "yazar": "Dostoyevski",
+        "kategori": "Roman",
+        "toplam_adet": 8,
+        "odunc_alanlar": [
+            "Örnek Okur"
+        ]
+    },
+    {
+        "id": 3,
+        "ad": "1984",
+        "yazar": "George Orwell",
+        "kategori": "Distopya",
+        "toplam_adet": 3,
+        "odunc_alanlar": []
+    },
+    {
+        "id": 4,
+        "ad": "Simyacı",
+        "yazar": "Paulo Coelho",
+        "kategori": "Roman",
+        "toplam_adet": 4,
+        "odunc_alanlar": []
+    },
+    {
+        "id": 5,
+        "ad": "Kürk Mantolu Madonna",
+        "yazar": "Sabahattin Ali",
+        "kategori": "Roman",
+        "toplam_adet": 2,
+        "odunc_alanlar": []
+    }
+]
