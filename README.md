@@ -140,9 +140,10 @@ Projenin geliştirilmesinde **ChatGPT** kullanılmıştır. Yapay zeka; proje fi
 kutuphane-takip-sistemi/
 ├── main.py
 ├── README.md
+├── kitaplar.json
 ├── .gitignore
 └── screenshots/
     └── arayuz.png
 ```
 
-`kitaplar.json` çalışma sırasında otomatik oluşturulur. Ödünç alan kişilerin isimlerini içerebileceğinden bu dosya herkese açık depoya dahil edilmemiştir. Uygulama yerel ve tek kullanıcılıdır; okur üyeliği, çevrimiçi veritabanı ve ödünç geçmişi arşivi içermez.
+'kitaplar.json' dosyası, uygulamanın ilk kullanımında örnek kitap kayıtlarının görüntülenebilmesi için projeye dahil edilmiştir. Yapılan değişiklikler bu dosyaya otomatik olarak kaydedilir. Örnek kayıtlar dışında gerçek kişisel veriler içermez. Uygulama yerel ve tek kullanıcılıdır; okur üyeliği, çevrimiçi veritabanı ve ödünç geçmişi arşivi içermez.
