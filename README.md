@@ -146,4 +146,6 @@ kutuphane-takip-sistemi/
     └── arayuz.png
 ```
 
-'kitaplar.json' dosyası, uygulamanın ilk kullanımında örnek kitap kayıtlarının görüntülenebilmesi için projeye dahil edilmiştir. Yapılan değişiklikler bu dosyaya otomatik olarak kaydedilir. Örnek kayıtlar dışında gerçek kişisel veriler içermez. Uygulama yerel ve tek kullanıcılıdır; okur üyeliği, çevrimiçi veritabanı ve ödünç geçmişi arşivi içermez.
+`kitaplar.json` dosyası, uygulamanın ilk kullanımında örnek kitap kayıtlarının görüntülenebilmesi için projeye dahil edilmiştir. Yapılan değişiklikler bu dosyaya otomatik olarak kaydedilir. Örnek kayıtlar dışında gerçek kişisel veriler içermez.
+
+Uygulama yerel ve tek kullanıcılıdır; okur üyeliği, çevrimiçi veritabanı ve ödünç geçmişi arşivi içermez.
