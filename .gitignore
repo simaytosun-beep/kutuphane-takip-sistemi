@@ -1,0 +1,10 @@
+# Geçici kayıt dosyaları
+kitaplar.tmp
+
+# Python geçici dosyaları
+__pycache__/
+*.pyc
+
+# Geliştirme ortamı dosyaları
+.vscode/
+.venv/
